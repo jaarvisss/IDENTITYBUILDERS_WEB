@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identity Builders | Engineering Extraordinary Digital Experiences</title>
+  <meta name="description" content="Identity Builders Pvt. Ltd. is an award-winning premium digital agency engineering high-performance enterprise-grade 3D experiences.">
+
+  <link rel="icon" type="image/png" href="./images/logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Identity Builders | Premium Digital Engineering">
+  <meta property="og:description" content="We craft premium websites, scalable web apps, mobile apps, AI automation & digital ecosystems that help ambitious businesses innovate, grow, and lead with confidence.">
+  <meta property="og:image" content="./images/hero_bg.png">
+  <meta property="og:site_name" content="Identity Builders">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Identity Builders | Premium Digital Engineering">
+  <meta name="twitter:description" content="We craft premium websites, scalable web apps, mobile apps, AI automation & digital ecosystems.">
+  <meta name="twitter:image" content="./images/hero_bg.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Manrope:wght@300;400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./index.css?v=1.1">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/",
+        "gsap": "https://esm.sh/gsap@3.12.2",
+        "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.2/ScrollTrigger",
+        "lenis": "https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.28/+esm"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <div id="webgl-container"></div>
+
+  <div class="noise-overlay"></div>
+  <div class="glow-layer"></div>
+
+  <nav class="nav-bar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-text">IDENTITY</span>
+        <span class="logo-subtext">BUILDERS</span>
+        <span class="logo-live-dot"></span>
+      </a>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="#contact" class="btn-primary nav-cta">
+        <span>Inquire</span>
+        <div class="btn-sweep"></div>
+      </a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+      <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close menu">✕</button>
+      <div class="mobile-nav-brand">IDENTITY<br><span>BUILDERS</span></div>
+      <nav class="mobile-nav-links">
+        <a href="#hero" class="mobile-nav-link">Home</a>
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#why-us" class="mobile-nav-link">Why Us</a>
+        <a href="#ecosystem" class="mobile-nav-link">Technologies</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-primary mobile-nav-cta">
+        <span>Start Your Project</span>
+        <div class="btn-sweep"></div>
+      </a>
+    </div>
+  </div>
+
+  <div id="scroll-wrapper">
+
+    <header id="hero" class="section hero-showroom-bg">
+      <div class="hero-bg-overlay"></div>
+      <div class="section-container hero-grid">
+
+        <div class="hero-content">
+          <div class="eyebrow" data-animate="reveal">ENGINEERING THE FUTURE</div>
+
+          <h1 class="hero-title" data-animate="reveal">
+            <span class="hero-title-greeting">Hi, We're</span> <br>
+            <span class="text-luxury-blue">Identity Builders</span>
+          </h1>
+
+          <p class="hero-tagline" data-animate="reveal">
+            We build beautiful, high-performance websites and apps that solve real business problems. We specialize in digital engineering and custom 3D web experiences.
+          </p>
+
+          <div class="hero-roles-line" data-animate="reveal">
+            Web Development — Mobile Apps — AI Automation — Cloud Engineering
+          </div>
+
+          <div class="hero-tech-tags" data-animate="reveal">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">Flutter</span>
+            <span class="tech-tag">Three.js</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">GSAP</span>
+          </div>
+
+          <div class="hero-actions" data-animate="reveal">
+            <a href="#services" class="btn-primary pill-btn">
+              <span>See our work</span>
+              <div class="btn-sweep"></div>
+            </a>
+            <a href="#contact" class="btn-secondary pill-btn">
+              <span>Contact Us</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+
+          <div class="hero-brand-circle" data-animate="reveal">
+            <div class="circle-glow-bg"></div>
+            <div class="circle-glass-inner">
+
+              <img src="./images/logo.png" alt="Identity Builders Logo" class="circle-logo-img">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <section id="services" class="section">
+      <div class="section-container">
+        <div class="section-header">
+          <div class="eyebrow">CAPABILITIES</div>
+          <h2 class="section-title">
+            Our Digital <br>
+            <span class="cormorant-italic">blueprints</span> of craft.
+          </h2>
+        </div>
+
+        <div class="services-showroom-stack">
+
+          <div class="service-card">
+            <div class="card-visual">
+              <div class="canvas-placeholder" data-scene="service-web"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-eyebrow">TECHNICAL CRAFT</div>
+              <h3 class="card-title">Website Development</h3>
+              <p class="card-desc">
+                We build tailored web environments utilizing native WebGL structures, microsecond edge routing, and clean semantic code. Crafted to represent luxury technology brands seeking absolute visual excellence.
+              </p>
+              <ul class="card-features">
+                <li><span>✦</span> Optimized loading speeds & zero layout shifts</li>
+                <li><span>✦</span> Interactive 3D shaders & custom geometry loops</li>
+                <li><span>✦</span> Fully responsive magazine layout systems</li>
+              </ul>
+              <a href="#contact" class="btn-secondary card-cta">
+                <span>Inquire blueprint</span>
+                <div class="btn-sweep"></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-visual">
+              <div class="canvas-placeholder" data-scene="service-webapp"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-eyebrow">SCALABLE SYSTEMS</div>
+              <h3 class="card-title">Web Applications</h3>
+              <p class="card-desc">
+                Bespoke SaaS architectures, advanced cloud dashboards, and real-time collaborative interfaces engineered for scale. Built with security, low-latency APIs, and flexible data layers.
+              </p>
+              <ul class="card-features">
+                <li><span>✦</span> Secure session management & authentication</li>
+                <li><span>✦</span> Real-time synchronization & database pipelines</li>
+                <li><span>✦</span> Advanced analytical visual graphs</li>
+              </ul>
+              <a href="#contact" class="btn-secondary card-cta">
+                <span>Inquire blueprint</span>
+                <div class="btn-sweep"></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-visual">
+              <div class="canvas-placeholder" data-scene="service-mobile"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-eyebrow">PORTABLE RIGOR</div>
+              <h3 class="card-title">Mobile App Development</h3>
+              <p class="card-desc">
+                High-performance native iOS and Android architectures. Crafted with fluid micro-interactions, responsive native layouts, and offline-first database synchronization.
+              </p>
+              <ul class="card-features">
+                <li><span>✦</span> True native components & fluid animations</li>
+                <li><span>✦</span> Deep hardware integration & edge APIs</li>
+                <li><span>✦</span> Automated App Store release pipelines</li>
+              </ul>
+              <a href="#contact" class="btn-secondary card-cta">
+                <span>Inquire blueprint</span>
+                <div class="btn-sweep"></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-visual">
+              <div class="canvas-placeholder" data-scene="service-ai"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-eyebrow">INTELLIGENT INTEGRATION</div>
+              <h3 class="card-title">AI & Automation</h3>
+              <p class="card-desc">
+                Connecting proprietary data streams to specialized neural networks and custom models. Automate critical enterprise workflows, enhance search logic, and deliver personalized user flows.
+              </p>
+              <ul class="card-features">
+                <li><span>✦</span> Custom model training & inference setups</li>
+                <li><span>✦</span> Cognitive search pipelines & embeddings</li>
+                <li><span>✦</span> Secure localized data ingestion gates</li>
+              </ul>
+              <a href="#contact" class="btn-secondary card-cta">
+                <span>Inquire blueprint</span>
+                <div class="btn-sweep"></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="card-visual">
+              <div class="canvas-placeholder" data-scene="service-marketing"></div>
+            </div>
+            <div class="card-content">
+              <div class="card-eyebrow">MARKET AMPLIFICATION</div>
+              <h3 class="card-title">Digital Marketing</h3>
+              <p class="card-desc">
+                We amplify digital products through technical SEO engineering, clean analytics dashboards, and highly targeted acquisition audits. Ensuring your brand achieves standard-setting visibility.
+              </p>
+              <ul class="card-features">
+                <li><span>✦</span> Professional SEO structure audit & performance</li>
+                <li><span>✦</span> Dynamic analytics data visual flows</li>
+                <li><span>✦</span> High-intent conversion funnel routing</li>
+              </ul>
+              <a href="#contact" class="btn-secondary card-cta">
+                <span>Inquire blueprint</span>
+                <div class="btn-sweep"></div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section why-section-bg">
+
+      <div class="section-container why-executive-container">
+
+        <div class="why-section-header">
+          <div class="eyebrow why-header-label">WHY IDENTITY BUILDERS</div>
+          <h2 class="why-header-title">Engineering Confidence Through Digital Excellence</h2>
+          <p class="why-header-desc">
+            Identity Builders combines strategy, design, engineering, and AI to deliver scalable digital products that solve real business problems.
+          </p>
+        </div>
+
+        <div class="why-diagram-viewport">
+
+          <div class="why-centerpiece-visual">
+            <div class="why-digital-core">
+              <div class="core-glow"></div>
+              <div class="core-ceramic-plate">
+                <svg viewBox="0 0 100 100" class="monogram-svg">
+                  <circle cx="50" cy="50" r="45" class="monogram-circle-outer" />
+                  <circle cx="50" cy="50" r="36" class="monogram-circle-inner" />
+                </svg>
+                <span class="monogram-text-b">IB</span>
+              </div>
+              <div class="core-ring core-ring-1"></div>
+              <div class="core-ring core-ring-2"></div>
+            </div>
+          </div>
+
+          <svg class="why-diagram-svg" viewBox="0 0 1200 1000" preserveAspectRatio="none">
+
+            <path d="M 600 500 L 500 500 Q 470 500 470 470 L 470 310 Q 470 280 440 280 L 340 280" class="why-pipeline-path" style="stroke: #67F0C8;" />
+            <path d="M 600 500 L 340 500" class="why-pipeline-path" style="stroke: #53B8FF;" />
+            <path d="M 600 500 L 500 500 Q 470 500 470 530 L 470 690 Q 470 720 440 720 L 340 720" class="why-pipeline-path" style="stroke: #67F0C8;" />
+
+            <path d="M 600 500 L 700 500 Q 730 500 730 470 L 730 310 Q 730 280 760 280 L 860 280" class="why-pipeline-path" style="stroke: #53B8FF;" />
+            <path d="M 600 500 L 860 500" class="why-pipeline-path" style="stroke: #67F0C8;" />
+            <path d="M 600 500 L 700 500 Q 730 500 730 530 L 730 690 Q 730 720 760 720 L 860 720" class="why-pipeline-path" style="stroke: #53B8FF;" />
+          </svg>
+
+          <div class="why-satellite sat-left-top">
+            <div class="sat-text">
+              <h4 class="sat-title">Business Strategy</h4>
+              <p class="sat-desc">Aligned with outcomes and long-term growth.</p>
+            </div>
+            <div class="sat-circle" style="border-color: #67F0C8;">
+              <svg viewBox="0 0 24 24"><path d="M12 2L2 12l10 10 10-10L12 2zm0 16.5L5.5 12 12 5.5l6.5 6.5-6.5 6.5z" fill="#67F0C8"/></svg>
+              <span class="sat-dot" style="background: #67F0C8;"></span>
+            </div>
+          </div>
+
+          <div class="why-satellite sat-left-middle">
+            <div class="sat-text">
+              <h4 class="sat-title">Enterprise Architecture</h4>
+              <p class="sat-desc">Auto-scaling cloud grids for global traffic.</p>
+            </div>
+            <div class="sat-circle" style="border-color: #53B8FF;">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="7" height="7" fill="none" stroke="#53B8FF" stroke-width="1.5"/>
+                <rect x="14" y="3" width="7" height="7" fill="none" stroke="#53B8FF" stroke-width="1.5"/>
+                <rect x="3" y="14" width="7" height="7" fill="none" stroke="#53B8FF" stroke-width="1.5"/>
+                <rect x="14" y="14" width="7" height="7" fill="none" stroke="#53B8FF" stroke-width="1.5"/>
+              </svg>
+              <span class="sat-dot" style="background: #53B8FF;"></span>
+            </div>
+          </div>
+
+          <div class="why-satellite sat-left-bottom">
+            <div class="sat-text">
+              <h4 class="sat-title">Strategic Advisory</h4>
+              <p class="sat-desc">Executive roadmap and tech growth planning.</p>
+            </div>
+            <div class="sat-circle" style="border-color: #67F0C8;">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="#67F0C8"/></svg>
+              <span class="sat-dot" style="background: #67F0C8;"></span>
+            </div>
+          </div>
+
+          <div class="why-satellite sat-right-top">
+            <div class="sat-circle" style="border-color: #53B8FF;">
+              <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#53B8FF"/></svg>
+              <span class="sat-dot" style="background: #53B8FF;"></span>
+            </div>
+            <div class="sat-text">
+              <h4 class="sat-title">Performance & Scale</h4>
+              <p class="sat-desc">Latency reduced to microseconds.</p>
+            </div>
+          </div>
+
+          <div class="why-satellite sat-right-middle">
+            <div class="sat-circle" style="border-color: #67F0C8;">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#67F0C8"/></svg>
+              <span class="sat-dot" style="background: #67F0C8;"></span>
+            </div>
+            <div class="sat-text">
+              <h4 class="sat-title">Quality Engineering</h4>
+              <p class="sat-desc">Rigorous testing ensuring zero regression.</p>
+            </div>
+          </div>
+
+          <div class="why-satellite sat-right-bottom">
+            <div class="sat-circle" style="border-color: #53B8FF;">
+              <svg viewBox="0 0 24 24"><path d="M7 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm10 0a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5z" fill="none" stroke="#53B8FF" stroke-width="1.5"/></svg>
+              <span class="sat-dot" style="background: #53B8FF;"></span>
+            </div>
+            <div class="sat-text">
+              <h4 class="sat-title">Partnership</h4>
+              <p class="sat-desc">Lifecycle roadmapping & active SLAs.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="ecosystem" class="section">
+      <div class="section-container tech-showroom-grid">
+
+        <div class="tech-content-column">
+          <div class="eyebrow">CAPABILITIES</div>
+          <h2 class="section-title">
+            Technologies <br>
+            <span class="cormorant-italic">we use</span>.
+          </h2>
+          <p class="section-desc">
+            We architect solutions selecting robust, modern frameworks to engineer highly performant, secure, and auto-scaling platforms.
+          </p>
+
+          <div class="tech-categories-grid">
+            <div class="tech-category-box">
+              <h5>Frontend</h5>
+              <p>React, Next.js, Angular, Vue, HTML, CSS, JavaScript, TypeScript</p>
+            </div>
+            <div class="tech-category-box">
+              <h5>Backend</h5>
+              <p>Node.js, Spring Boot, Express, Laravel, Python</p>
+            </div>
+            <div class="tech-category-box">
+              <h5>Mobile</h5>
+              <p>Flutter, React Native, Kotlin, Swift</p>
+            </div>
+            <div class="tech-category-box">
+              <h5>Databases</h5>
+              <p>PostgreSQL, MongoDB, MySQL, Firebase, Supabase</p>
+            </div>
+            <div class="tech-category-box">
+              <h5>Cloud</h5>
+              <p>AWS, Azure, Docker, Kubernetes, Vercel</p>
+            </div>
+            <div class="tech-category-box">
+              <h5>AI & automation</h5>
+              <p>OpenAI, Gemini, LangChain, n8n, Pinecone</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-visual-column">
+          <div class="ecosystem-showcase">
+            <div class="canvas-placeholder" data-scene="ecosystem"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-container contact-layout">
+        <div class="contact-header">
+          <div class="eyebrow">INQUIRY</div>
+          <h2 class="section-title">
+            Start <br>
+            <span class="cormorant-italic">building</span>.
+          </h2>
+          <p class="contact-lead">
+            Connect with our engineering experts to sketch out your blueprint. Our architectural consultants will respond in 24 hours.
+          </p>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="glass-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="Alexander Vance">
+              </div>
+              <div class="form-group">
+                <label for="email">Corporate Email</label>
+                <input type="email" id="email" required placeholder="alex@aether.co">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone" required placeholder="Enter your contact number">
+            </div>
+            <div class="form-group">
+              <label for="project-type">Blueprint Category</label>
+              <select id="project-type">
+                <option>Web Architecture & 3D</option>
+                <option>Enterprise Native App</option>
+                <option>UI/UX Design System</option>
+                <option>Applied AI Integration</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Blueprint Outline</label>
+              <textarea id="message" rows="5" placeholder="Outline the digital experiences you seek to engineer..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-submit">
+              <span>Initiate Project</span>
+              <div class="btn-sweep"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section-container footer-minimal-content">
+        <div class="footer-top-row">
+          <a href="#hero" class="footer-logo-link">
+            <span class="footer-logo-text">IDENTITY</span>
+            <span class="footer-logo-sub">BUILDERS</span>
+          </a>
+          <p class="footer-minimal-tagline">Engineering premium digital products and 3D experiences.</p>
+        </div>
+
+        <div class="footer-links-row">
+          <a href="#services" class="footer-min-link">Services</a>
+          <a href="#why-us" class="footer-min-link">Why Us</a>
+          <a href="#ecosystem" class="footer-min-link">Technologies</a>
+          <a href="#contact" class="footer-min-link">Inquire</a>
+          <span class="footer-link-separator">/</span>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-min-link social-link-icon" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="footer-social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="https://www.instagram.com/identitybuliders?igsh=MXducWJqaDAydDJiZg==" target="_blank" rel="noopener" class="footer-min-link social-link-icon" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="footer-social-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+        </div>
+
+        <div class="footer-bottom-row">
+          <p class="footer-copyright">&copy; 2026 Identity Builders. All rights reserved.</p>
+          <p class="footer-hq-info">HQ: Pune, Maharashtra, IN</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="custom-cursor">VIEW</div>
+
+  <script type="module" src="./js/main.js"></script>
+
+  <script>
+    (function() {
+      var hamburger = document.getElementById('nav-hamburger');
+      var overlay = document.getElementById('mobile-nav-overlay');
+      var closeBtn = document.getElementById('mobile-nav-close');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-nav-cta');
+
+      function openMenu() {
+        overlay.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        hamburger.classList.add('is-active');
+      }
+      function closeMenu() {
+        overlay.classList.remove('is-open');
+        document.body.style.overflow = '';
+        hamburger.classList.remove('is-active');
+      }
+
+      hamburger && hamburger.addEventListener('click', openMenu);
+      closeBtn && closeBtn.addEventListener('click', closeMenu);
+      overlay && overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) closeMenu();
+      });
+      mobileLinks.forEach(function(link) {
+        link.addEventListener('click', closeMenu);
+      });
+    })();
+  </script>
+</body>
+</html>

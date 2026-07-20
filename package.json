@@ -1,0 +1,11 @@
+{
+  "name": "identity-builders",
+  "version": "1.0.0",
+  "description": "Premium Digital Engineering Studio website",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "Identity Builders",
+  "license": "ISC"
+}
